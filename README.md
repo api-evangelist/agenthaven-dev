@@ -90,26 +90,26 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Agenthaven Dev Agentic Access](https://apis.io/agentic-access/agenthaven-dev/agenthaven-dev-agentic-access/)
+- [Agent Bench Agentic Access](https://apis.io/agentic-access/agenthaven-dev/agenthaven-dev-agentic-access/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Agenthaven Dev Authentication](https://apis.io/security/agenthaven-dev/agenthaven-dev-authentication/)
-- [Agenthaven Dev Domain Security](https://apis.io/security/agenthaven-dev/agenthaven-dev-domain-security/)
+- [Agent Bench Authentication](https://apis.io/security/agenthaven-dev/agenthaven-dev-authentication/)
+- [Agent Bench Domain Security](https://apis.io/security/agenthaven-dev/agenthaven-dev-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Agenthaven Dev Plans Pricing](https://apis.io/plans/agenthaven-dev/agenthaven-dev-plans-pricing/)
+- [Agent Bench Plans Pricing](https://apis.io/plans/agenthaven-dev/agenthaven-dev-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Agenthaven Dev Rate Limits](https://apis.io/rate-limits/agenthaven-dev/agenthaven-dev-rate-limits/)
+- [Agent Bench Rate Limits](https://apis.io/rate-limits/agenthaven-dev/agenthaven-dev-rate-limits/)
 
 ## Where to find this API
 
@@ -120,18 +120,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 18.2** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 17.0** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 65.0 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 31.6 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 30.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 28.5** — agent-aware
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,7 +147,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -156,8 +156,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | half (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agenthaven-dev/](https://apis.io/providers/agenthaven-dev/).
 
